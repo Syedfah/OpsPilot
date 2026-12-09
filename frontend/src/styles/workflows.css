@@ -1,0 +1,133 @@
+﻿.workflow-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+  overflow-wrap: anywhere;
+}
+
+.workflow-card h5 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #17263b;
+}
+
+.workflow-stage-list {
+  display: grid;
+  gap: 10px;
+}
+
+.workflow-stage {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  padding: 12px;
+  background: #f8fafc;
+}
+
+.workflow-stage-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.workflow-stage.stage-done {
+  border-color: #bbdfca;
+  background: #f0fdf4;
+}
+
+.stage-done .workflow-stage-icon {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.workflow-stage.stage-waiting {
+  border-color: #f1d49a;
+  background: #fffbeb;
+}
+
+.workflow-decision {
+  background: #eef2ff;
+  color: #4338ca;
+  padding: 7px 12px;
+  border-radius: 7px;
+  font-size: 0.85rem;
+  text-transform: capitalize;
+}
+
+.workflow-card .progress-bar {
+  background-color: #4f46e5;
+}
+
+.workflow-validation-summary {
+  background: #f1f5f9;
+  border-radius: 9px;
+  padding: 16px;
+}
+
+.workflow-validation-summary strong {
+  font-size: 1.5rem;
+}
+
+.workflow-policy-answer {
+  padding: 16px;
+  background: #f8fafc;
+  border-left: 3px solid #4f46e5;
+  white-space: pre-wrap;
+  line-height: 1.7;
+}
+
+.workflow-source {
+  padding: 13px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.workflow-source summary,
+.workflow-card summary {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.workflow-source-content {
+  white-space: pre-wrap;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.workflow-json {
+  background: #17263b;
+  color: #e2e8f0;
+  padding: 16px;
+  border-radius: 8px;
+  max-height: 420px;
+  overflow: auto;
+  font-size: 0.8rem;
+}
+
+.workflow-empty {
+  text-align: center;
+  padding: 65px 25px;
+}
+
+.workflow-empty > i {
+  display: block;
+  color: #94a3b8;
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 575px) {
+  .workflow-card {
+    padding: 15px;
+  }
+}

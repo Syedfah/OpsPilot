@@ -1,0 +1,61 @@
+.po-table {
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.po-table thead th {
+  background: #f1f5f9;
+  color: #475569;
+  font-weight: 600;
+  padding: 13px 12px;
+  white-space: nowrap;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.po-table tbody td {
+  padding: 15px 12px;
+  border-color: #edf0f5;
+}
+
+.po-table tbody tr:hover td {
+  background: #f8fafc;
+}
+
+.po-status {
+  display: inline-flex;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.po-status.approved {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.po-status.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.po-status.cancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.po-status.neutral {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.po-detail {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 14px;
+  height: 100%;
+  overflow-wrap: anywhere;
+}

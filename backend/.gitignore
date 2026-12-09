@@ -1,0 +1,19 @@
+
+
+# Local data and deployment secrets
+.env
+.env.docker
+.venv/
+__pycache__/
+*.pyc
+uploads/
+chroma_db/
+model_cache/
+logs/
+local_backups/
+phase6_backup_*/
+.env.container
+
+demo_reviewer_credentials.json
+!.env.docker.example
+!.env.container.example

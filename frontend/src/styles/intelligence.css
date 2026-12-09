@@ -1,0 +1,54 @@
+.intelligence-section {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.intelligence-result {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.intelligence-checks {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  max-height: 480px;
+  overflow-y: auto;
+  padding: 8px 16px;
+}
+
+.intelligence-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 13px;
+}
+
+.intelligence-check:last-child {
+  border-bottom: 0;
+}
+
+.intelligence-check > i {
+  font-size: 16px;
+}
+
+.intelligence-result summary {
+  cursor: pointer;
+}
+
+.intelligence-section .progress {
+  height: 18px;
+}
+
+@media (max-width: 575px) {
+  .intelligence-section,
+  .intelligence-result {
+    padding: 12px;
+  }
+}

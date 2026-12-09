@@ -1,0 +1,139 @@
+.audit-panel,
+.audit-metric {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.025);
+}
+
+.audit-metric {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 100%;
+}
+
+.audit-metric-icon {
+  background: #f5f7fb;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 1.3rem;
+}
+
+.audit-workflow-info {
+  background: #f5f7fb;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.audit-timeline {
+  position: relative;
+}
+
+.audit-event {
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 24px;
+}
+
+.audit-event:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  left: 19px;
+  top: 40px;
+  bottom: 0;
+  width: 2px;
+  background: #e2e8f0;
+}
+
+.audit-event-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 50%;
+  font-size: 1.15rem;
+}
+
+.audit-event-content {
+  min-width: 0;
+  flex: 1;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 18px;
+  overflow-wrap: anywhere;
+}
+
+.audit-event-time {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.audit-transition,
+.audit-comments {
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.audit-comments {
+  white-space: pre-wrap;
+}
+
+.audit-summary {
+  color: #0d6efd;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.audit-json {
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 0.8rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 350px;
+  overflow: auto;
+}
+
+.audit-empty {
+  text-align: center;
+  padding: 50px 15px;
+  color: #64748b;
+}
+
+.audit-empty > i {
+  font-size: 2.5rem;
+  color: #94a3b8;
+}
+
+@media (max-width: 575px) {
+  .audit-panel,
+  .audit-metric {
+    padding: 14px;
+  }
+
+  .audit-event {
+    gap: 10px;
+  }
+
+  .audit-event-content {
+    padding: 12px;
+  }
+
+  .audit-metric-icon {
+    display: none;
+  }
+}

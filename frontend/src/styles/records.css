@@ -1,0 +1,83 @@
+.record-detail {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 14px;
+  height: 100%;
+  overflow-wrap: anywhere;
+}
+
+.record-table {
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.record-table thead th {
+  background: #f1f5f9;
+  color: #475569;
+  font-weight: 600;
+  padding: 13px 12px;
+  white-space: nowrap;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.record-table tbody td {
+  padding: 15px 12px;
+  border-color: #edf0f5;
+}
+
+.record-table tbody tr:hover td {
+  background: #f8fafc;
+}
+
+.record-section {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.validation-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 13px;
+}
+
+.validation-check:last-child {
+  border-bottom: 0;
+}
+
+.history-entry {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  padding: 12px;
+  margin-top: 10px;
+}
+
+.history-entry summary {
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.document-text {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 16px;
+  max-height: 420px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.document-filename {
+  min-width: 180px;
+  max-width: 320px;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,76 @@
+.approval-panel {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.035);
+  overflow-wrap: anywhere;
+}
+
+.approval-panel h5 {
+  color: #17263b;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.approval-amount {
+  padding: 20px;
+  border-radius: 10px;
+  background: #f5f7fb;
+}
+
+.approval-amount h2 {
+  color: #17263b;
+  font-weight: 700;
+}
+
+.approval-instructions {
+  padding-left: 20px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.approval-instructions li {
+  margin-bottom: 12px;
+}
+
+.approval-empty-icon {
+  font-size: 42px;
+  color: #94a3b8;
+}
+
+.approval-comment,
+.approval-source {
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #f8fafc;
+  white-space: pre-wrap;
+}
+
+.approval-source {
+  margin-bottom: 10px;
+}
+
+.approval-source summary,
+.approval-panel details summary {
+  cursor: pointer;
+}
+
+.approval-source-text,
+.approval-policy-answer {
+  white-space: pre-wrap;
+  line-height: 1.7;
+}
+
+.approval-check {
+  padding: 9px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+}
+
+@media (max-width: 575px) {
+  .approval-panel {
+    padding: 16px;
+  }
+}

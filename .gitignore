@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.pfx
+*credentials*.json
+*secrets*.json
+
+# Frontend dependencies and generated build
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Runtime data
+uploads/
+logs/
+model_cache/
+chroma_db/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Backups and temporary files
+local_backups/
+frontend_backups/
+documentation_backup/
+*backup*/
+*.bak
+*.bak.*
+*.tmp
+*.zip
+phase*_output.txt
+phase*_diagnostic.txt
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/backend/tests/fix_sample_overbilling.py
+/backend/tests/langgraph_e2e_result.json
+/backend/tests/rag_evaluation_results.json
+!/backend/.env.docker.example
+!/backend/.env.container.example
